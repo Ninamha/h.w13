@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+    <p id="hello"></p>
+    <p id="hi"></p>
+    <p id="welcome"></p>
+
+    <script>
+        class Student {
+            constructor(name) {
+                this.Studentname = name;
+            }
+            static hello() {
+                return "hello! are you a new student ?";
+            }
+            static hi() {
+                return "hi! what's your name ?";
+            }
+            static welcome() {
+                return "welcome! to the school ?";
+            }
+        }
+        myname = new Student("Carol");
+        document.getElementById("hello").innerHTML = Student.hello();
+        myname = new Student("Carol");
+        document.getElementById("hi").innerHTML = Student.hi();
+        myname = new Student("Carol");
+        document.getElementById("welcome").innerHTML = Student.welcome();
+    </script>
+    
+   <h1>pt -2</h1>
+    <p id="cake"></p>
+    <p id="cake1"></p>
+    <script>
+        class student {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+
+            }
+        }
+        cake = new student("Riya", 2012);
+        document.getElementById("cake").innerHTML =
+            "My name is" + cake.name + ".I was born in" + cake.year + ".And my age is" + cake.age();
+        cake1 = new student("Tina", 2016);
+        document.getElementById("cake1").innerHTML =
+            "My name is" + cake1.name + ".I was born in" + cake1.year + ".And my age is"  + cake1.age();
+    </script>
+</body>
+
+</html>
